@@ -4,6 +4,8 @@
 
 完全离线：内置 FastAPI Mock 服务，无需外网、无需被测环境即可跑通全部用例。
 
+![测试报告](docs/report.png)
+
 ## 特性
 
 - **分层设计**：配置 / 公共能力 / Mock 服务 / 用例 / 数据 分离
@@ -61,6 +63,11 @@ python run.py -k crud              # 按名称筛选
 | `test_create_user` | 数据驱动：合法数据 201，缺字段 422 |
 | `test_user_crud_flow` | 创建→查询→修改→删除→确认 404 全链路 |
 | `test_list_users_pagination` | 分页字段与每页条数校验 |
+
+## 版本说明（踩坑记录）
+
+`pytest 9.x` + `pytest-html 4.2.x` 会导致报告页面「环境」和用例表格空白——数据在页面里，但 JS 渲染失败。
+本项目锁定 `pytest 8.x` + `pytest-html 4.1.x`，`requirements.txt` 中已限制版本范围。
 
 ## 如何扩展
 

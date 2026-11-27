@@ -1,6 +1,7 @@
-pytest>=8.0
+# 注意：pytest 9 与 pytest-html 4.2 组合会导致报告表格渲染为空，故锁定 8.x / 4.1.x
+pytest>=8.0,<9
 requests>=2.31
-pytest-html>=4.1
+pytest-html>=4.1,<4.2
 PyYAML>=6.0
 fastapi>=0.110
 uvicorn>=0.27
