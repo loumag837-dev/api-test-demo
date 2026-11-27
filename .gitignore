@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+logs/
+reports/*.html
+# 报告作为作品示例保留，其余生成文件不入库
+!reports/report.html
+.venv/

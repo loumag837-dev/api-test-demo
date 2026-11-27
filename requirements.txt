@@ -1,0 +1,6 @@
+pytest>=8.0
+requests>=2.31
+pytest-html>=4.1
+PyYAML>=6.0
+fastapi>=0.110
+uvicorn>=0.27

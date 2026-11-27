@@ -1,0 +1,13 @@
+# 数据驱动用例：新增用户的参数化数据，改这里不用改代码
+create_users:
+  - case: 正常创建-中文名
+    payload: { name: 张三, email: zhangsan@test.com }
+    expected_status: 201
+
+  - case: 正常创建-英文名
+    payload: { name: Alice, email: alice@test.com }
+    expected_status: 201
+
+  - case: 缺少必填字段email-应校验失败
+    payload: { name: 李四 }
+    expected_status: 422
