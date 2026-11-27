@@ -1,0 +1,27 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "运行全部测试",
+      "type": "shell",
+      "command": "python",
+      "args": ["run.py"],
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "只跑冒烟用例",
+      "type": "shell",
+      "command": "python",
+      "args": ["run.py", "-m", "smoke"],
+      "problemMatcher": []
+    },
+    {
+      "label": "打开测试报告",
+      "type": "shell",
+      "command": "Start-Process",
+      "args": ["reports/report.html"],
+      "problemMatcher": []
+    }
+  ]
+}

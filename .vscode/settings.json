@@ -4,5 +4,9 @@
     "**/.pytest_cache": true,
     "logs": true,
     ".venv": true
-  }
+  },
+  "python.testing.pytestEnabled": true,
+  "python.testing.pytestArgs": ["testcases"],
+  "python.testing.unittestEnabled": false,
+  "terminal.integrated.defaultProfile.windows": "PowerShell"
 }
