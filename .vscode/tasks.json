@@ -3,7 +3,7 @@
   "tasks": [
     {
       "label": "运行全部测试",
-      "type": "shell",
+      "type": "process",
       "command": "python",
       "args": ["run.py"],
       "group": { "kind": "build", "isDefault": true },
@@ -11,16 +11,16 @@
     },
     {
       "label": "只跑冒烟用例",
-      "type": "shell",
+      "type": "process",
       "command": "python",
       "args": ["run.py", "-m", "smoke"],
       "problemMatcher": []
     },
     {
       "label": "打开测试报告",
-      "type": "shell",
-      "command": "Start-Process",
-      "args": ["reports/report.html"],
+      "type": "process",
+      "command": "powershell.exe",
+      "args": ["-NoProfile", "-Command", "Start-Process 'reports/report.html'"],
       "problemMatcher": []
     }
   ]
